@@ -1,6 +1,6 @@
 # Frontend Mentor - Order summary component
 
-![Design preview for the Recipe page coding challenge](https://github.com/Zeynab-jalalian/NFT-preview-card-component/blob/main/screencapture-127-0-0-1-5500-index-html-2025-12-08-11_43_37.png)
+![Design preview](https://github.com/Zeynab-jalalian/Order-summary-component/blob/main/pic.png)
 
 ## Welcome! 👋
 
